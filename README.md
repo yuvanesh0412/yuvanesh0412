@@ -209,19 +209,6 @@ Salary forecasting using simple & multiple linear regression on the Kaggle Salar
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yuvanesh0412&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64B5F6&icon_color=64B5F6&text_color=c9d1d9&count_private=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yuvanesh0412&theme=tokyonight&hide_border=true&background=0d1117&ring=64B5F6&fire=FF6B35&currStreakLabel=64B5F6" />
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvanesh0412&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64B5F6&text_color=c9d1d9&langs_count=8" />
-
-</div>
-
----
-
 ## 💼 Career Timeline
 
 ```
