@@ -283,3 +283,20 @@ DevOps / CI-CD           ██████████████░░░░�
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:0f3460,100:0d0d1a&height=130&section=footer" />
 
 </div>
+
+
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yuvanesh0412&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=yuvanesh0412&theme=tokyonight&hide_border=true)
+
+</div>
+
+<div align="center">
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yuvanesh0412&theme=tokyo-night&hide_border=true)
+
+</div>
